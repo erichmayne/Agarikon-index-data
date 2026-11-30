@@ -21,12 +21,12 @@ data contract: every field, cadence, gate and licence.
 
 ## Current snapshot
 
-Generated 2026-11-29T06:37:42-08:00
+Generated 2026-11-30T12:13:35-08:00
 
 | dataset | rows |
 |---|---|
 | clinics | 2,248 |
-| facilitators | 344 |
+| facilitators | 347 |
 | grants | 407 |
 | industry | 167 |
 | institutions | 2,328 |
