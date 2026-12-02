@@ -21,7 +21,7 @@ data contract: every field, cadence, gate and licence.
 
 ## Current snapshot
 
-Generated 2026-12-01T12:33:20-08:00
+Generated 2026-12-02T10:20:51-08:00
 
 | dataset | rows |
 |---|---|
@@ -31,7 +31,7 @@ Generated 2026-12-01T12:33:20-08:00
 | industry | 167 |
 | institutions | 2,328 |
 | papers | 32,289 |
-| policy | 1,539 |
+| policy | 1,541 |
 | research | 4,528 |
 | researchers | 9,100 |
 | retreats | 217 |
