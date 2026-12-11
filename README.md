@@ -21,7 +21,7 @@ data contract: every field, cadence, gate and licence.
 
 ## Current snapshot
 
-Generated 2026-12-10T11:10:32-08:00
+Generated 2026-12-11T06:40:40-08:00
 
 | dataset | rows |
 |---|---|
